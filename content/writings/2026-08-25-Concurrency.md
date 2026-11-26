@@ -1,5 +1,8 @@
 ---
 title: "Modern Concurrency is black magic btw"
+author:
+  name: "Claire Tam"
+  url: "/about/"
 description: "The Illusion of Free Concurrency: The Math, Memory, and Mechanics of M:N Threading"
 date: 2026-08-25
 draft: true
@@ -211,12 +214,12 @@ $$\text{Memory Reduction} = \frac{10,000\text{ MB}}{24\text{ MB}} \approx \mathb
 * **Max Concurrency Limit ($M_{\text{max}}$):** $M_{\text{max}} = \frac{N}{\alpha} = N \times \frac{W}{T_{\text{CPU}}}$ *(for $N$ CPU cores)*
 * **Max Throughput Limit ($\lambda_{\text{max}}$):** $\lambda_{\text{max}} = \frac{N}{T_{\text{CPU}}}$
 
-**When I/O-Bound Workloads ($\alpha \ll 1$)**
+### When I/O-Bound Workloads ($\alpha \ll 1$)
 
 * Tasks spend almost all their time waiting on the network or database ($T_{\text{I/O}} \gg T_{\text{CPU}}$), making $\alpha$ tiny (e.g., $\alpha = 0.005$).
 * **Result:** High multiplexing capacity. A few carrier threads ($N$) can easily juggle hundreds of thousands of virtual tasks ($M \gg N$) by context-switching during I/O waits.
 
-**CPU-Bound Workloads ($\alpha = 1.0$)**
+### CPU-Bound Workloads ($\alpha = 1.0$)
 
 * Pure compute tasks have zero I/O wait ($T_{\text{I/O}} = 0 \implies W = T_{\text{CPU}} \implies \alpha = 1.0$).
 * **Result:** Capacity strictly collapses to hardware limits ($M_{\text{max}} = N$). Spawning $1,000,000$ virtual threads on a 4-core machine does not make the math run faster: it just adds scheduling overhead while excess tasks starve in queues.
