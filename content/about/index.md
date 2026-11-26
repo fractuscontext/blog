@@ -1,35 +1,35 @@
-+++
-title = 'About'
-date = 2026-06-28T20:45:36+09:30
-draft = false
+---
+title: 'About'
+date: 2022-01-01
+lastMod: 2026-11-28
+draft: false
+description: About this blog, about this theme, and about me
+---
 
-[menu.main]
-  name = "About"
-  pageRef = '/about'
-  weight = 30
-+++
+The blog is named the way it is to poke fun at Avant-Garde Furnishings on Currie Street in Adelaide, which was a real furniture store before it turned into an art bar that nobody has ever seen open, and which has looked like an abandoned Dadaist installation ever since 2019.
 
-## About this blog
+![Graphic design is my passion meme](./image.png)
 
-Good artists copy, great artists steal. Why reinvent the reel when you can just steal? 😼
+I study Software Engineering, and in my spare time I also explore Human-Computer Interaction (HCI) and read about psychology.
 
-Victims of theft:
+This site started out as an attempt to design a website as ugly as possible while users could still work out how to use it (and while adhering to Nielsen Norman’s 10 Usability Heuristics), but it ended up over-engineered.
 
-- [probberechts/hexo-theme-cactus](https://github.com/probberechts/hexo-theme-cactus)
-- [The Cyber Vanguard](https://cyber.dabamos.de/index.html)
-- [SoHo Geocites, especially PAMS' PALACE](https://geocities.restorativland.org/SoHo/1045/)
+As a "good artist", I have decided not to copy others but to steal from them 😼, so:
 
-## About Me
+- The navbar was inspired by [hexo-theme-cactus](https://github.com/probberechts/hexo-theme-cactus) and [Blackle Mori](https://www.blackle-mori.com/projects/nge-parody/)
+- The `Writings/timeline` logic was inspired by [saicaca/fuwari](https://github.com/saicaca/fuwari)
+- Some assets were recreated from [PAMS' PALACE](https://geocities.restorativland.org/SoHo/1045/) and [cyber.dabamos.de](https://cyber.dabamos.de/index.html)
 
-<img src="./image.png" width="300" alt="Graphics design is my passion.">
+Learn more about this theme at <https://github.com/fractuscontext/hugo-theme-floral-cities>.
 
-I study Software Engineering but I also do Human-Computer Interaction (HCI) stuff and read psychology stuff in my spare time.
+If you have questions about, well, anything, find me on [/gh/](https://github.com/fractuscontext), or <a href="#" id="getEmail">click here to reveal my email</a> (JavaScript required, or inspect the page source).
 
-This site is my attempt to design something as ugly and unconventional as possible while following Nielsen Norman's 10 Usability Heuristics and Usability.
+<script>
+  const getEmailEl = document.querySelector('#getEmail');
+  const b64Email = 'Y2xhaXJlMjAyNnQgW2F0XSBwb3N0ZW8gW2RvdF0gbmV0';
 
-## Contacts
-
-You can find me on:
-
-- [/gh/](https://github.com/fractuscontext)
-- /e/ -> claire2026t [at] posteo [dot] net
+  getEmailEl.addEventListener('click', (event) => {
+    event.preventDefault();
+    getEmailEl.replaceWith(document.createTextNode(atob(b64Email)));
+  });
+</script>
