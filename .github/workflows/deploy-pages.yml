@@ -28,7 +28,7 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - uses: nixbuild/nix-quick-install-action@v35
+      - uses: nixbuild/nix-quick-install-action@v36
       - uses: Mic92/hestia@v3
 
       - name: Build Hugo Site
