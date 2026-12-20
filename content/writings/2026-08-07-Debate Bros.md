@@ -112,7 +112,7 @@ Look at the Bamboo Ceiling phenomenon, where Asian professionals are statistical
 
 ### The Institutional Reality
 
-Finally, look at the lived reality on our own campuses. According to the [2026 Human Rights Commission’s Respect@Uni](https://humanrights.gov.au/resource-hub/race/respect-at-uni-study-into-antisemitism,-islamophobia,-racism-and-the-experience-of-first-nations-people#:~:text=70%%20of%20survey%20respondents) report detailing systemic institutional blind spots, over 80% of Chinese, Northeast Asian, and First Nations respondents report experiencing racism at university.
+Finally, look at the lived reality on our own campuses. According to the [2026 Human Rights Commission’s Respect@Uni](https://humanrights.gov.au/resource-hub/race/respect-at-uni-study-into-antisemitism,-islamophobia,-racism-and-the-experience-of-first-nations-people#:~:text=70%25%20of%20survey%20respondents) report detailing systemic institutional blind spots, over 80% of Chinese, Northeast Asian, and First Nations respondents report experiencing racism at university.
 
 Yet, this reality remains invisible to the dominant group because the system actively suppresses it: only 6% of victims ever file complaints due to fear of consequences, and up to 80% report profound dissatisfaction with university complaint processes. It is not a "feeling" or a "small sample sise." It is a statistically proven, institutional failure perfectly disguised as objective reality.
 

@@ -51,14 +51,14 @@
         let
           run-local-server = pkgs.writeShellScriptBin "run-local-server" ''
             set -euo pipefail
-            site="$(${pkgs.git}/bin/git rev-parse --show-toplevel)/test-site"
+            site="$(${pkgs.git}/bin/git rev-parse --show-toplevel)"
             exec ${pkgs.hugo}/bin/hugo server -DF --noHTTPCache --disableFastRender \
               -s "$site" --baseURL http://localhost/ "$@"
           '';
 
           build-github-pages = pkgs.writeShellScriptBin "build-github-pages" ''
             set -euo pipefail
-            site="$(${pkgs.git}/bin/git rev-parse --show-toplevel)/test-site"
+            site="$(${pkgs.git}/bin/git rev-parse --show-toplevel)"
             exec ${pkgs.hugo}/bin/hugo -F --gc --minify -s "$site" -d "$site/output" "$@"
           '';
         in
